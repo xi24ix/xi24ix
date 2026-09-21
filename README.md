@@ -2,7 +2,7 @@
 - 👀 I’m interested in AI real-time Conversational Apps
 - 🌱 I’m currently learning the future stack
 - 💞️ I’m looking to collaborate on AI projects
-- 📫 Reach me on zobeidi.com or info@xiix.ai
+- 📫 Reach me on zobeidi.com
 - ⚡ Fun fact: I'm an Alchemist
 
 <!---
