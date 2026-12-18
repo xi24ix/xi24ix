@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @xi24ix
-- 👀 I’m interested in AI real-time Conversational Apps
+- 👀 I’m interested in AI Frontier Tranformation and Digital Apps
 - 🌱 I’m currently learning the future stack
 - 💞️ I’m looking to collaborate on AI projects
 - 📫 Reach me on zobeidi.com
